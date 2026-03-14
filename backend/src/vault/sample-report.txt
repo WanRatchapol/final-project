@@ -1,0 +1,22 @@
+FairShare Trip Expense Report
+=============================
+Generated: 2026-03-14
+Trip: Bangkok Weekend Getaway
+
+Member Balances:
+  - Alice: paid THB 3,500 | owes THB 1,200 | net +2,300
+  - Bob:   paid THB 1,000 | owes THB 2,500 | net -1,500
+  - Carol: paid THB 2,200 | owes THB 3,000 | net -800
+
+Expense Breakdown:
+  1. Hotel Nimman       THB 3,000  (accommodation) — paid by Alice
+  2. Street Food Tour   THB 800    (food)          — paid by Bob
+  3. Grab to Airport    THB 450    (transport)      — paid by Carol
+  4. Souvenirs          THB 1,200  (shopping)       — paid by Alice
+  5. Dinner at Gaggan   THB 2,750  (food)          — paid by Carol
+
+Settlement Transactions (minimum):
+  → Bob pays Alice THB 1,500
+  → Carol pays Alice THB 800
+
+--- End of Report ---
