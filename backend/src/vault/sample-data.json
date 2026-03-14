@@ -1,0 +1,14 @@
+{
+  "trip": "Bangkok Weekend Getaway",
+  "members": ["Alice", "Bob", "Carol"],
+  "baseCurrency": "THB",
+  "expenses": [
+    { "title": "Hotel Nimman", "amount": 3000, "category": "accommodation", "paidBy": "Alice" },
+    { "title": "Street Food Tour", "amount": 800, "category": "food", "paidBy": "Bob" },
+    { "title": "Grab to Airport", "amount": 450, "category": "transport", "paidBy": "Carol" },
+    { "title": "Souvenirs", "amount": 1200, "category": "shopping", "paidBy": "Alice" },
+    { "title": "Dinner at Gaggan", "amount": 2750, "category": "food", "paidBy": "Carol" }
+  ],
+  "totalExpenses": 8200,
+  "generatedAt": "2026-03-14T12:00:00.000Z"
+}
